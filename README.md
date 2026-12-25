@@ -1,82 +1,46 @@
 # TaskMaker
-Nombres:
-Cesar Vera
-Christian Mendoza  
-Ignacio Garcia
-Manuel Delgadillo 
 
-Descripcion
-Aplicación desarrollada en flutter que permite a los usuarios agregar nuevas tareas, marcarlas como completadas, eliminarlas de la lista, generar reportes por estado de tareas en curso y tareas completadas.  
+App de tareas en Flutter con Firebase, hecha en equipo durante una semana de marzo de 2024 para la universidad.
 
-![Logo de Mi Proyecto](https://meterpreter.org/wp-content/uploads/2018/09/flutter.png)
+<img src="docs/inicio.png" alt="Pantalla de bienvenida de TaskMaker" width="280">
 
-Planificacion:  
-Como equipo planeamos desarrollar el programa en el trascurso de la semana, desde la fecha 08/03/2024 hasta 15/03/2024. Los integrantes del quipo son:  
-08/03/2024: definición de actividades correspondientes a cada miembro del equipo.  
-11/03/2024: primera presentacion para el desarrollo  
-12/03/2024: segunda presentacion para el desarrollo  
-13/03/2024: tercera presentacion para el desarrollo  
-14/03/2024: cuarta presentacion para el desarrollo  
-15/03/2024: ultima presentacion para el desarrollo y merge  
+## Qué hace
 
-Diseño:  
-Pantalla principal  
-Pantalla de ver/añadir tareas  
+- Registro e inicio de sesión con correo, y perfil editable con foto.
+- Tareas con nota, categoría (estudio, salud, casa, trabajo, viajes y otras) y fecha y hora de inicio y de fin.
+- Marcar tareas como completadas, editarlas, borrarlas y buscarlas.
+- Gráficos con el resumen de las tareas en el perfil.
 
-Pages:  
-Task  
-Task UI HomePage  
-Task UI abm  
-Buscador  
-Calendario  
-Estadisticas  
+## Tecnología
 
-Ramas:  
-Main  
-Persistencia  
-Pages  
-Diseño  
+Flutter, Riverpod para el estado, Firebase (Authentication, Firestore y Storage) y gráficos de Syncfusion.
 
-Funciones:  
-Cesar Vera (Persistencia)  
-Christian Mendoza (Clases)  
-Ignacio Garcia (Diseño)  
-Manuel Delgadillo (Diseño UI)
+## Correrla
 
-Configuración del Proyecto:  
+Necesita un proyecto propio de Firebase con Authentication (correo y contraseña), Firestore y Storage activados.
 
-Para utilizar esta aplicación Flutter con una base de datos en Firebase, sigue los pasos a continuación:  
-
-Configurar Firebase  
- 
-Accede a la consola de Firebase (https://console.firebase.google.com/) y crea un nuevo proyecto.  
-Configura tu proyecto para utilizar Firestore como base de datos.  
-Configurar Dependencias  
-
-En el archivo pubspec.yaml de tu proyecto Flutter, agrega las dependencias necesarias para Firebase. Ejemplo:  
-
-dependencies:  
-  firebase_core: ^2.5.0  
-  cloud_firestore: ^3.2.0  
-Inicializar Firebase  
-
-En el archivo principal de tu aplicación (generalmente main.dart), inicializa Firebase al inicio de tu aplicación:  
- 
-
-import 'package:firebase_core/firebase_core.dart';  
-
-void main() async {  
-  WidgetsFlutterBinding.ensureInitialized();  
-  await Firebase.initializeApp();  
-  runApp(MyApp());  
-}  
-Acceder a la Base de Datos  
-
-Utiliza el servicio FirebaseFirestore para acceder y manipular datos en Firestore.  
-
-Ejecutar la Aplicación  
-
-Ejecuta tu aplicación Flutter usando el siguiente comando en la terminal:
-
+```bash
+dart pub global activate flutterfire_cli
+flutterfire configure      # genera lib/firebase_options.dart con tu proyecto
+flutter pub get
 flutter run
-¡Listo! Ahora puedes disfrutar de tu aplicación Flutter conectada a una base de datos en Firebase. Asegúrate de ajustar las configuraciones y nombres de las colecciones según las necesidades específicas de tu proyecto.
+```
+
+## Estado
+
+Proyecto terminado como trabajo de la materia. Con Flutter 3.44 compila para web y abre la pantalla de bienvenida; el resto de las pantallas no se volvió a probar con esa versión.
+
+La consulta de tareas lee la colección completa, así que para usarla con varias personas hay que filtrar por usuario y proteger la colección con reglas de Firestore.
+
+## Equipo
+
+| Integrante | Parte |
+| --- | --- |
+| Cesar Vera | Persistencia |
+| Christian Mendoza | Clases |
+| Ignacio Garcia | Diseño |
+| Manuel Delgadillo | Diseño de interfaz |
+
+## Contacto
+
+Cesar Vera: [LinkedIn](https://www.linkedin.com/in/cesar-mateo-vera) o [cesar.vera.andrade@gmail.com](mailto:cesar.vera.andrade@gmail.com).

@@ -30,12 +30,12 @@ class TaskDetails extends StatelessWidget {
           const Gap(16),
           Text(
             task.title,
-            style: style!.headline6!.copyWith(
+            style: style!.titleLarge!.copyWith(
               fontWeight: FontWeight.bold,
               fontSize: 20,
             ),
           ),
-          Text(task.time, style: style.subtitle1),
+          Text(task.time, style: style.titleMedium),
           const Gap(16),
           Visibility(
             visible: task.isCompleted == 1,
@@ -61,7 +61,7 @@ class TaskDetails extends StatelessWidget {
             task.note.isEmpty
                 ? 'No hay informacion adicional para esta tarea'
                 : task.note,
-            style: style.subtitle1,
+            style: style.titleMedium,
             textAlign: TextAlign.center,
           ),
           const Gap(16),

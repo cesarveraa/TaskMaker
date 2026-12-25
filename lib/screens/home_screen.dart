@@ -100,7 +100,7 @@ class HomeScreen extends ConsumerWidget {
                     ),
                     Text(
                       'Pendientes',
-                      style: context.textTheme.headline6?.copyWith(
+                      style: context.textTheme.titleLarge?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -110,7 +110,7 @@ class HomeScreen extends ConsumerWidget {
                     ),
                     Text(
                       'En progreso',
-                      style: context.textTheme.headline6?.copyWith(
+                      style: context.textTheme.titleLarge?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -120,7 +120,7 @@ class HomeScreen extends ConsumerWidget {
                     ),
                     Text(
                       'Completadas',
-                      style: context.textTheme.headline6?.copyWith(
+                      style: context.textTheme.titleLarge?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),
                     ),
