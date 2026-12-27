@@ -1,12 +1,12 @@
 {
-    "name": "op1",
-    "short_name": "op1",
+    "name": "TaskMaker",
+    "short_name": "TaskMaker",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#F7F8FC",
+    "theme_color": "#5E70A6",
+    "description": "Tus tareas por día, por categoría y por cómo van.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
@@ -31,5 +31,6 @@
             "type": "image/png",
             "purpose": "maskable"
         }
-    ]
+    ],
+    "lang": "es"
 }

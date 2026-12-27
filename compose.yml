@@ -1,0 +1,17 @@
+# docker compose up --build   →   http://localhost:8000/docs
+services:
+  servidor:
+    build:
+      context: .
+      dockerfile: servidor/Dockerfile
+    # Solo desde esta computadora. Para usar la app en un teléfono de la misma red: ESCUCHA=0.0.0.0
+    ports: ["${ESCUCHA:-127.0.0.1}:${PUERTO:-8000}:8000"]
+    environment:
+      # Con 1 crea una cuenta con tareas de ejemplo. Fuera de tu computadora, EJEMPLOS=0.
+      EJEMPLOS: ${EJEMPLOS:-1}
+    volumes:
+      - guardado:/app/guardado
+    restart: unless-stopped
+
+volumes:
+  guardado:

@@ -1,0 +1,17 @@
+{
+  "persona": { "nombre": "Ana Rojas", "bio": "Segundo semestre de Ingeniería de Sistemas. Las tareas de ejemplo son inventadas." },
+  "tareas": [
+    { "titulo": "Informe de física", "nota": "Falta la tabla de errores y la conclusión.", "categoria": "estudio", "estado": "pendiente", "dia": -1, "minuto": 1080, "dura": 120 },
+    { "titulo": "Comprar cuadernos", "nota": "Dos de cien hojas, cuadriculados.", "categoria": "compras", "estado": "pendiente", "dia": 0, "minuto": 1020, "dura": 45 },
+    { "titulo": "Práctica de bases de datos", "nota": "Ejercicios 4 al 9. Avanzar con Luis.", "categoria": "estudio", "estado": "progreso", "dia": 0, "minuto": 870, "dura": 540 },
+    { "titulo": "Regar las plantas", "nota": "", "categoria": "casa", "estado": "completada", "dia": 0, "minuto": 450, "dura": 15 },
+    { "titulo": "Control con la dentista", "nota": "Llevar la radiografía.", "categoria": "salud", "estado": "pendiente", "dia": 1, "minuto": 600, "dura": 60 },
+    { "titulo": "Diapositivas del proyecto", "nota": "Una por integrante, con capturas.", "categoria": "trabajo", "estado": "progreso", "dia": 1, "minuto": 540, "dura": 1740 },
+    { "titulo": "Cumpleaños de Martín", "nota": "Pasar por la torta a las cinco.", "categoria": "social", "estado": "pendiente", "dia": 3, "minuto": 1140, "dura": 180 },
+    { "titulo": "Pasaje a Cochabamba", "nota": "Preguntar por el bus de la noche.", "categoria": "viajes", "estado": "pendiente", "dia": 5, "minuto": 660, "dura": 30 },
+    { "titulo": "Leer el capítulo 3", "nota": "", "categoria": "estudio", "estado": "completada", "dia": -1, "minuto": 540, "dura": 90 },
+    { "titulo": "Correr en el parque", "nota": "", "categoria": "salud", "estado": "completada", "dia": -2, "minuto": 390, "dura": 40 },
+    { "titulo": "Pagar el internet", "nota": "", "categoria": "casa", "estado": "completada", "dia": -3, "minuto": 720, "dura": 20 },
+    { "titulo": "Ordenar mis fotos", "nota": "Las del celular viejo.", "categoria": "personal", "estado": "completada", "dia": -4, "minuto": 1200, "dura": 75 }
+  ]
+}
